@@ -1,0 +1,118 @@
+{
+  "id": "clip-001",
+  "title": "Bekommen Geflüchtete mehr Geld als Rentner?",
+  "status": "entwurf",
+  "voice": "de_DE-thorsten-high",
+  "lengthScale": 1.0,
+  "pauseAfterSceneMs": 350,
+  "targetDurationSec": [
+    45,
+    75
+  ],
+  "endcard": {
+    "name": "Projektname",
+    "logo": null
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "kind": "feed",
+      "text": "„Geflüchtete kriegen mehr Geld als unsere Rentner.“ Hast du das auch schon gelesen? Schauen wir gemeinsam nach.",
+      "overlay": "Geflüchtete kriegen mehr als Rentner?",
+      "visual": "Ein Smartphone-Feed scrollt; ein Kommentar mit der Behauptung ploppt auf und bleibt stehen. Eine Lupe schiebt sich ins Bild."
+    },
+    {
+      "id": 2,
+      "kind": "grundsicherung",
+      "text": "Wer in Deutschland kein oder zu wenig Einkommen hat, bekommt Grundsicherung. Das gilt beim Bürgergeld genauso wie für Rentnerinnen und Rentner mit kleiner Rente. Im Jahr 2026 sind das für eine alleinstehende Person 563 Euro im Monat, dazu kommen die Wohnkosten.",
+      "overlay": "563 € / Monat",
+      "overlaySub": "Grundsicherung 2026\n+ Wohnkosten",
+      "visual": "Eine ältere Frau am Küchentisch, daneben eine Waage. In ihre Waagschale fällt ein Stapel Münzen, Zahl zählt hoch.",
+      "countTo": 563
+    },
+    {
+      "id": 3,
+      "kind": "asyl",
+      "text": "Asylsuchende bekommen in den ersten 36 Monaten Leistungen nach dem Asylbewerberleistungsgesetz. Im Jahr 2026 sind das für eine alleinstehende Person 455 Euro, ebenfalls plus Unterkunft. Also gut 100 Euro weniger.",
+      "overlay": "455 € / Monat",
+      "overlaySub": "Asylbewerberleistungen 2026\n+ Unterkunft",
+      "badge": "−108 €",
+      "visual": "Ein junger Mann mit Rucksack setzt sich ihr gegenüber. In die zweite Waagschale fällt ein kleinerer Stapel, die Waage neigt sich zur Frau.",
+      "countTo": 455
+    },
+    {
+      "id": 4,
+      "kind": "sachleistung",
+      "text": "Und oft kommt das nicht einmal als Geld an. In Unterkünften gibt es vieles als Sachleistung, und das Taschengeld landet häufig auf einer Bezahlkarte.",
+      "overlay": "Sachleistungen\nund Bezahlkarte",
+      "visual": "Ein Teil seines Stapels verwandelt sich in ein Essenstablett und eine Karte mit Chip-Symbol."
+    },
+    {
+      "id": 5,
+      "kind": "anerkannt",
+      "text": "Wer als Flüchtling anerkannt ist, bekommt danach dieselbe Grundsicherung wie alle anderen. Nicht mehr. Dieselbe.",
+      "overlay": "Anerkannt = dieselbe\nGrundsicherung.",
+      "overlaySub": "Nicht mehr.",
+      "visual": "Ein Stempel „anerkannt“ erscheint; beide Waagschalen gleichen sich aus und stehen gerade."
+    },
+    {
+      "id": 6,
+      "kind": "gemeinsam",
+      "text": "Warum hält sich das Gerücht trotzdem? Weil es leicht ist, Menschen gegeneinander auszuspielen. Dabei wünschen sich die Rentnerin und der Geflüchtete am Ende dasselbe: ein sicheres Zuhause und ein Leben in Würde.",
+      "overlay": "Ein sicheres Zuhause.",
+      "overlaySub": "Ein Leben in Würde.",
+      "visual": "Die Waage löst sich auf. Beide sitzen am selben Tisch, Kamera zieht zurück; ein warmes Fenster, zwei Tassen."
+    },
+    {
+      "id": 7,
+      "kind": "abschluss",
+      "text": "Prüf Zahlen, bevor du teilst. Die Quellen stehen in der Beschreibung.",
+      "overlay": "Prüf Zahlen, bevor du teilst.",
+      "overlaySub": "Quellen in der Beschreibung",
+      "visual": "Zurück zum Feed: Die Lupe wird zu einem Häkchen-Symbol. Endkarte mit Projektlogo."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bundesregierung: Regelsätze der Sozialleistungen bleiben unverändert (1.1.2026)",
+      "url": "https://www.bundesregierung.de/breg-de/aktuelles/nullrunde-buergergeld-2383676",
+      "claim": "563 Euro für Alleinstehende, gilt auch für die Grundsicherung im Alter und bei Erwerbsminderung.",
+      "expect": [
+        "563"
+      ]
+    },
+    {
+      "title": "Bekanntmachung der Leistungssätze nach § 3a AsylbLG für 2026",
+      "url": "https://www.gesetze-im-internet.de/asylblg_3aabs4bek_2026/BJNR0FB0A0025.html",
+      "claim": "202 Euro persönlicher Bedarf plus 253 Euro notwendiger Bedarf, zusammen 455 Euro.",
+      "expect": [
+        "202",
+        "253"
+      ]
+    },
+    {
+      "title": "§ 2 AsylbLG",
+      "url": "https://www.gesetze-im-internet.de/asylblg/__2.html",
+      "claim": "Leistungen entsprechend der Sozialhilfe erst nach 36 Monaten Aufenthalt.",
+      "expect": [
+        "36 Monate"
+      ]
+    },
+    {
+      "title": "asyl.net: Grundleistungen nach dem AsylbLG",
+      "url": "https://www.asyl.net/themen/sozialrecht/asylbewerberleistungsgesetz/grundleistungen-nach-asylblg",
+      "claim": "Sachleistungen in Gemeinschaftsunterkünften, Bezahlkarte für den persönlichen Bedarf seit 2024.",
+      "expect": [
+        "Bezahlkarte"
+      ]
+    }
+  ],
+  "description": "Bekommen Geflüchtete mehr Geld als Rentner? Nein. 2026 liegt die Grundsicherung für Alleinstehende bei 563 Euro im Monat, Asylsuchende bekommen 455 Euro. Wer anerkannt ist, bekommt dieselbe Grundsicherung wie alle anderen.\n\nDie Stimme in diesem Video ist KI-generiert.",
+  "hashtags": [
+    "#Faktencheck",
+    "#Grundsicherung",
+    "#Asyl",
+    "#Rente",
+    "#Desinformation"
+  ]
+}
