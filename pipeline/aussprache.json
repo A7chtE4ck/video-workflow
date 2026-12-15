@@ -9,5 +9,18 @@
   "Flüchtling": "Flühchtling",
   "Flüchtlinge": "Flühchtlinge",
   "Würde": "Wührde",
-  "36": "sechsunddreißig"
+  "Deepfakes": "Diep-Feeks",
+  "Deepfake": "Diep-Feek",
+  "Whataboutism": "Wott-Ebaut-Ismus",
+  "HateAid": "Heyt Ejd",
+  "Correctiv": "Korrektiv",
+  "_nur_von_hand_pruefbar": [
+    "Deepfakes",
+    "Deepfake",
+    "Whataboutism",
+    "HateAid",
+    "Correctiv",
+    "Bitkom"
+  ],
+  "_hinweis_von_hand": "Englische Namen und Begriffe kann Whisper nicht zuverlässig schreiben. Sie zählen nicht in den automatischen Abgleich und stehen im Prüfbericht als 'von Hand anhören'."
 }

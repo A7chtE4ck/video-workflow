@@ -1,0 +1,122 @@
+{
+  "id": "clip-003",
+  "title": "Antisemitismus 2025: 24 Vorfälle am Tag",
+  "status": "entwurf",
+  "voice": "de_DE-thorsten-high",
+  "lengthScale": 1.0,
+  "pauseAfterSceneMs": 350,
+  "targetDurationSec": [
+    35,
+    75
+  ],
+  "endcard": {
+    "name": "Projektname",
+    "logo": null,
+    "slogan": "Hinschauen. Melden. Beistehen."
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "kind": "hook",
+      "claim": "„Antisemitismus? Gibt es bei uns doch kaum noch.“",
+      "text": "„Antisemitismus gibt es bei uns doch kaum noch.“ Das hört man oft. Die Zahlen sagen etwas anderes.",
+      "overlay": "Kaum noch?"
+    },
+    {
+      "id": 2,
+      "kind": "icon",
+      "icons": [
+        "warnung"
+      ],
+      "countTo": 8725,
+      "text": "Die Recherche- und Informationsstelle Antisemitismus, kurz RIAS, hat für das Jahr 2025 in Deutschland 8.725 antisemitische Vorfälle dokumentiert.",
+      "overlay": "8.725 Vorfälle",
+      "overlaySub": "RIAS-Jahresbericht 2025"
+    },
+    {
+      "id": 3,
+      "kind": "icon",
+      "icons": [
+        "uhr"
+      ],
+      "text": "Das sind im Schnitt 24 Vorfälle an jedem einzelnen Tag.",
+      "overlay": "24 pro Tag"
+    },
+    {
+      "id": 4,
+      "kind": "balken",
+      "bars": [
+        {
+          "label": "im Internet",
+          "value": 2314,
+          "display": "2.314"
+        },
+        {
+          "label": "rechtsextremer Hintergrund",
+          "value": 807
+        }
+      ],
+      "text": "2.314 dieser Vorfälle passierten im Internet. Bei 807 Vorfällen sah RIAS einen rechtsextremen Hintergrund, so viele wie noch nie.",
+      "overlay": "Ein genauerer Blick"
+    },
+    {
+      "id": 5,
+      "kind": "menschen",
+      "text": "Hinter jeder Zahl steht ein Mensch, der beleidigt, bedroht oder angegriffen wurde. Und gezählt wird nur, was jemand meldet.",
+      "overlay": "Hinter jeder Zahl ein Mensch"
+    },
+    {
+      "id": 6,
+      "kind": "icon",
+      "icons": [
+        "sprechblase",
+        "schild"
+      ],
+      "text": "Wenn du so etwas erlebst oder beobachtest, kannst du es bei RIAS melden, online und auf Wunsch anonym.",
+      "overlay": "Melden hilft",
+      "overlaySub": "report-antisemitism.de"
+    },
+    {
+      "id": 7,
+      "kind": "abschluss",
+      "text": "Hinschauen, melden, beistehen. Die Quellen stehen in der Beschreibung.",
+      "overlay": "Hinschauen. Melden. Beistehen.",
+      "overlaySub": "Quellen in der Beschreibung"
+    }
+  ],
+  "sources": [
+    {
+      "title": "RIAS: Antisemitische Vorfälle in Deutschland 2025 (Jahresbericht, PDF)",
+      "url": "https://report-antisemitism.de/documents/17-06-26_RIAS_Bund_Jahresbericht_2025.pdf",
+      "claim": "8.725 Vorfälle 2025, 2.314 online, 807 mit rechtsextremem Hintergrund.",
+      "expect": [
+        "8.725",
+        "2.314",
+        "807"
+      ]
+    },
+    {
+      "title": "ZDFheute: Antisemitismus-Bericht 2025, täglich 24 Vorfälle",
+      "url": "https://www.zdfheute.de/politik/deutschland/antisemitismus-juden-israel-hasskriminalitaet-bericht-rias-100.html",
+      "claim": "Im Schnitt 24 Vorfälle pro Tag.",
+      "expect": [
+        "24"
+      ]
+    },
+    {
+      "title": "RIAS: Vorfall melden",
+      "url": "https://www.report-antisemitism.de/report",
+      "claim": "Vorfälle können online gemeldet werden, auf Wunsch anonym.",
+      "expect": [
+        "anonym"
+      ]
+    }
+  ],
+  "description": "RIAS hat 2025 in Deutschland 8.725 antisemitische Vorfälle dokumentiert, im Schnitt 24 pro Tag. Vorfälle kannst du bei RIAS melden, auf Wunsch anonym.\n\nDie Stimme in diesem Video ist KI-generiert.",
+  "hashtags": [
+    "#Antisemitismus",
+    "#RIAS",
+    "#NieWiederIstJetzt",
+    "#Zivilcourage"
+  ]
+}

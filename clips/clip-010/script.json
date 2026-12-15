@@ -1,0 +1,108 @@
+{
+  "id": "clip-010",
+  "title": "Hasskommentar? Drei Schritte",
+  "status": "entwurf",
+  "voice": "de_DE-thorsten-high",
+  "lengthScale": 1.0,
+  "pauseAfterSceneMs": 350,
+  "targetDurationSec": [
+    35,
+    75
+  ],
+  "endcard": {
+    "name": "Projektname",
+    "logo": null,
+    "slogan": "Sichern. Melden. Anzeigen."
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "kind": "hook",
+      "claim": "„Du bist hier nicht erwünscht. Verschwinde!“",
+      "text": "Ein Hasskommentar unter deinem Post oder unter dem einer Freundin. Was jetzt? Drei Schritte.",
+      "overlay": "Was tun gegen Hass?"
+    },
+    {
+      "id": 2,
+      "kind": "icon",
+      "icons": [
+        "kamera"
+      ],
+      "text": "Erstens: Beweise sichern. Mach einen Screenshot, auf dem Datum und Uhrzeit zu sehen sind, und speicher den Link zum Kommentar.",
+      "overlay": "1. Beweise sichern",
+      "overlaySub": "Screenshot mit Datum und Uhrzeit, Link speichern"
+    },
+    {
+      "id": 3,
+      "kind": "icon",
+      "icons": [
+        "warnung"
+      ],
+      "text": "Zweitens: Melde den Kommentar bei der Plattform. Das darfst du auch, wenn er nicht dich selbst betrifft.",
+      "overlay": "2. Bei der Plattform melden"
+    },
+    {
+      "id": 4,
+      "kind": "icon",
+      "icons": [
+        "schild"
+      ],
+      "text": "Drittens: Ist er strafbar, etwa als Beleidigung oder Bedrohung, kannst du in fast allen Bundesländern online bei der Polizei Anzeige erstatten.",
+      "overlay": "3. Anzeige erstatten",
+      "overlaySub": "über die Online-Wache der Polizei"
+    },
+    {
+      "id": 5,
+      "kind": "icon",
+      "icons": [
+        "herz",
+        "menschen"
+      ],
+      "text": "Und wenn du selbst betroffen bist: Du bist nicht allein. Die Beratungsstelle HateAid hilft Betroffenen kostenlos.",
+      "overlay": "Du bist nicht allein",
+      "overlaySub": "Beratung: HateAid"
+    },
+    {
+      "id": 6,
+      "kind": "abschluss",
+      "text": "Sichern, melden, anzeigen. Die Quellen stehen in der Beschreibung.",
+      "overlay": "Sichern. Melden. Anzeigen.",
+      "overlaySub": "Quellen in der Beschreibung"
+    }
+  ],
+  "sources": [
+    {
+      "title": "HateAid: Rechtssichere Screenshots erstellen",
+      "url": "https://hateaid.org/rechtssichere-screenshots/",
+      "claim": "Screenshot mit Datum und Uhrzeit, Link sichern.",
+      "expect": [
+        "Screenshot",
+        "Datum"
+      ]
+    },
+    {
+      "title": "WEB.DE: Inhalte sichern, anzeigen, so wehrst du dich gegen Hass im Netz",
+      "url": "https://web.de/magazine/digital/inhalte-sichern-anzeigen-hass-netz-wehren-38524674",
+      "claim": "Auch Dritte können melden; Anzeige über die Online-Wachen der Polizei in fast allen Bundesländern.",
+      "expect": [
+        "Dritte",
+        "Online-Wache"
+      ]
+    },
+    {
+      "title": "HateAid: Beratung für Betroffene",
+      "url": "https://hateaid.org/betroffenenberatung/",
+      "claim": "Kostenlose Beratung für Betroffene digitaler Gewalt.",
+      "expect": [
+        "kostenlos"
+      ]
+    }
+  ],
+  "description": "Hasskommentar gesehen? 1. Beweise sichern, 2. bei der Plattform melden, 3. bei Straftaten online Anzeige erstatten. Betroffene bekommen kostenlose Beratung bei HateAid.\n\nDie Stimme in diesem Video ist KI-generiert.",
+  "hashtags": [
+    "#HassImNetz",
+    "#HateAid",
+    "#Zivilcourage",
+    "#Hatespeech"
+  ]
+}

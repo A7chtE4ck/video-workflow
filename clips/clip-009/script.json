@@ -1,0 +1,96 @@
+{
+  "id": "clip-009",
+  "title": "Whataboutism: der Ablenkungstrick",
+  "status": "entwurf",
+  "voice": "de_DE-thorsten-high",
+  "lengthScale": 1.0,
+  "pauseAfterSceneMs": 350,
+  "targetDurationSec": [
+    35,
+    75
+  ],
+  "endcard": {
+    "name": "Projektname",
+    "logo": null,
+    "slogan": "Bleib beim Thema."
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "kind": "hook",
+      "claim": "„Und was ist mit den anderen? Da sagt keiner was!“",
+      "text": "Du kritisierst etwas, und sofort kommt: „Und was ist mit den anderen?“ Dafür gibt es einen Namen: Whataboutism.",
+      "overlay": "„Und was ist mit …?“"
+    },
+    {
+      "id": 2,
+      "kind": "icon",
+      "icons": [
+        "sprechblase",
+        "pfeil"
+      ],
+      "text": "Statt auf die Kritik einzugehen, wird mit einem Gegenvorwurf abgelenkt. Und plötzlich redet niemand mehr über das eigentliche Thema.",
+      "overlay": "Gegenvorwurf statt Antwort"
+    },
+    {
+      "id": 3,
+      "kind": "icon",
+      "icons": [
+        "uhr",
+        "megafon"
+      ],
+      "text": "Der Trick ist alt. Schon im Kalten Krieg war er als Propagandatechnik bekannt.",
+      "overlay": "Ein alter Trick",
+      "overlaySub": "schon im Kalten Krieg"
+    },
+    {
+      "id": 4,
+      "kind": "liste",
+      "items": [
+        "Ruhig benennen",
+        "Beides kann wichtig sein",
+        "Zurück zum Thema"
+      ],
+      "text": "So reagierst du: Benenne es ruhig. Sag, dass beides wichtig sein kann. Und komm zurück zum eigentlichen Punkt.",
+      "overlay": "So reagierst du"
+    },
+    {
+      "id": 5,
+      "kind": "menschen",
+      "text": "Aber Vorsicht: Nicht jeder Einwand ist Whataboutism. Manchmal ist ein Vergleich berechtigt. Entscheidend ist, ob er das Gespräch weiterbringt oder abwürgt.",
+      "overlay": "Nicht jeder Einwand\nist ein Trick"
+    },
+    {
+      "id": 6,
+      "kind": "abschluss",
+      "text": "Bleib beim Thema. Die Quellen stehen in der Beschreibung.",
+      "overlay": "Bleib beim Thema.",
+      "overlaySub": "Quellen in der Beschreibung"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Mimikama: Whataboutism erkennen, wenn „Ja, aber …“ kommt",
+      "url": "https://www.mimikama.org/whataboutism-erkennen-kontern/",
+      "claim": "Ablenkung durch Gegenvorwurf; nicht jeder Themenwechsel ist Whataboutism.",
+      "expect": [
+        "Whataboutism"
+      ]
+    },
+    {
+      "title": "Wikipedia: Whataboutism",
+      "url": "https://de.wikipedia.org/wiki/Whataboutism",
+      "claim": "Als Propagandatechnik aus dem Kalten Krieg bekannt.",
+      "expect": [
+        "Kalten Krieg"
+      ]
+    }
+  ],
+  "description": "Whataboutism heißt: Auf Kritik kommt ein Gegenvorwurf, und das eigentliche Thema verschwindet. So erkennst du den Trick und reagierst ruhig.\n\nDie Stimme in diesem Video ist KI-generiert.",
+  "hashtags": [
+    "#Whataboutism",
+    "#Diskussionskultur",
+    "#Rhetorik",
+    "#Medienkompetenz"
+  ]
+}

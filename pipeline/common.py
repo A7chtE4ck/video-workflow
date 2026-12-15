@@ -61,6 +61,7 @@ def norm_word(w: str) -> str:
 
 def norm_tokens(text: str) -> list[str]:
     out: list[str] = []
+    text = text.replace("%", " prozent").replace("€", " euro")
     for raw in text.split():
         for part in raw.split("-"):
             n = norm_word(part)

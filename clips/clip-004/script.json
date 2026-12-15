@@ -1,0 +1,119 @@
+{
+  "id": "clip-004",
+  "title": "Rechtsextremismus: Nur eine Randerscheinung?",
+  "status": "entwurf",
+  "voice": "de_DE-thorsten-high",
+  "lengthScale": 1.0,
+  "pauseAfterSceneMs": 350,
+  "targetDurationSec": [
+    35,
+    75
+  ],
+  "endcard": {
+    "name": "Projektname",
+    "logo": null,
+    "slogan": "Widersprich, wenn Hetze laut wird."
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "kind": "hook",
+      "claim": "„Die paar Rechtsextremen sind doch eine Randerscheinung.“",
+      "text": "„Die paar Rechtsextremen sind doch eine Randerscheinung.“ Schauen wir, was der Verfassungsschutz dazu sagt.",
+      "overlay": "Nur eine Randerscheinung?"
+    },
+    {
+      "id": 2,
+      "kind": "balken",
+      "bars": [
+        {
+          "label": "2024",
+          "value": 50250,
+          "display": "50.250"
+        },
+        {
+          "label": "2025",
+          "value": 58700,
+          "display": "58.700"
+        }
+      ],
+      "text": "Er rechnete im Jahr 2024 rund 50.250 Menschen dem rechtsextremistischen Spektrum zu. Ein Jahr später waren es 58.700. Ein Plus von rund 17 Prozent.",
+      "overlay": "Rechtsextremistisches\nPersonenpotenzial",
+      "overlaySub": "Verfassungsschutzbericht 2025"
+    },
+    {
+      "id": 3,
+      "kind": "icon",
+      "icons": [
+        "warnung"
+      ],
+      "countTo": 3294,
+      "text": "Insgesamt zählten die Behörden für 2025 genau 58.851 extremistische Straftaten, aus allen Richtungen. Die Gewalttaten stiegen um rund zehn Prozent auf 3.294.",
+      "overlay": "3.294 Gewalttaten",
+      "overlaySub": "extremistisch motiviert, 2025"
+    },
+    {
+      "id": 4,
+      "kind": "icon",
+      "icons": [
+        "menschen"
+      ],
+      "text": "Eine Randerscheinung ist das also nicht. Aber die große Mehrheit im Land lebt die Demokratie. Sie muss nur sichtbar sein.",
+      "overlay": "Die Mehrheit zählt",
+      "overlaySub": "wenn sie sich zeigt"
+    },
+    {
+      "id": 5,
+      "kind": "liste",
+      "items": [
+        "Im Verein",
+        "In der Schule",
+        "Im Familienchat"
+      ],
+      "text": "Zum Beispiel im Verein, in der Schule oder im Familienchat, wenn jemand Hetze teilt.",
+      "overlay": "Wo du etwas sagen kannst"
+    },
+    {
+      "id": 6,
+      "kind": "abschluss",
+      "text": "Widersprich, wenn Hetze laut wird. Die Quellen stehen in der Beschreibung.",
+      "overlay": "Widersprich.",
+      "overlaySub": "Quellen in der Beschreibung"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bundesregierung: Verfassungsschutzbericht 2025, steigende Bedrohung durch Extremismus",
+      "url": "https://www.bundesregierung.de/breg-de/aktuelles/verfassungsschutzbericht-2025-2445498",
+      "claim": "58.851 Straftaten mit extremistischem Hintergrund, 3.294 Gewalttaten (rund zehn Prozent mehr).",
+      "expect": [
+        "58.851",
+        "3.294"
+      ]
+    },
+    {
+      "title": "beck-aktuell: Verfassungsschutzbericht 2025 vorgestellt (30.6.2026)",
+      "url": "https://www.beck-aktuell.de/heute-im-recht/rechtsgeschehen/verfassungsschutzbericht-2025-vorgestellt-2026-06-30",
+      "claim": "Rechtsextremistisches Personenpotenzial 58.700 (2024: 50.250).",
+      "expect": [
+        "58.700",
+        "50.250"
+      ]
+    },
+    {
+      "title": "evangelisch.de: Verfassungsschutz geht von mehr Extremisten aus (30.6.2026)",
+      "url": "https://www.evangelisch.de/inhalte/256777/30-06-2026/verfassungsschutz-geht-von-mehr-extremisten-aus",
+      "claim": "Plus von rund 17 Prozent beim rechtsextremistischen Personenpotenzial.",
+      "expect": [
+        "17 Prozent"
+      ]
+    }
+  ],
+  "description": "Der Verfassungsschutz rechnet 58.700 Menschen dem rechtsextremistischen Spektrum zu, rund 17 Prozent mehr als im Vorjahr. Extremistische Gewalttaten stiegen 2025 auf 3.294.\n\nDie Stimme in diesem Video ist KI-generiert.",
+  "hashtags": [
+    "#Rechtsextremismus",
+    "#Verfassungsschutz",
+    "#Demokratie",
+    "#Zivilcourage"
+  ]
+}

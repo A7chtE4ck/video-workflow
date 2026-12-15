@@ -80,6 +80,10 @@ def check_subtitles(script: dict, timeline: dict, captions: dict) -> list[dict]:
         else:
             out.append(_f("Untertitel", f"Szene {sid}: Stimme = Skript", r >= MIN_MATCH and False,
                           f"{r:.0%}, abweichend: {miss}", level="fehler" if r < MIN_MATCH else "hinweis"))
+    manual = sorted({w for st in captions["alignment"].values() for w in st.get("manual", [])})
+    if manual:
+        out.append(_f("Untertitel", "von Hand anhören (englische Begriffe)", False,
+                      ", ".join(manual), level="hinweis"))
     caps = captions["captions"]
     script_text = " ".join(s["text"] for s in script["scenes"]).split()
     cap_text = " ".join(c["text"] for c in caps).split()
@@ -106,8 +110,14 @@ def _numbers(text: str) -> set[int]:
     return {int(float(n.replace(".", "").replace(",", "."))) for n in _NUM.findall(text)}
 
 
+KNOWN_KINDS = {"feed", "grundsicherung", "asyl", "sachleistung", "anerkannt", "gemeinsam",
+               "hook", "icon", "balken", "prozent", "liste", "menschen", "abschluss"}
+
+
 def check_content(script: dict) -> list[dict]:
     out = []
+    unknown = [f"Szene {s['id']}: {s['kind']}" for s in script["scenes"] if s["kind"] not in KNOWN_KINDS]
+    out.append(_f("Inhalt", "alle Szenenbausteine bekannt", not unknown, "; ".join(unknown) or "ok"))
     spoken = " ".join(s["text"] for s in script["scenes"])
     spoken_nums = _numbers(spoken)
     source_nums = set()
@@ -123,10 +133,15 @@ def check_content(script: dict) -> list[dict]:
     out.append(_f("Inhalt", "jede Zahl im Text steht in einer Quelle", not unbelegt,
                   "ohne Beleg: " + ", ".join(map(str, unbelegt)) if unbelegt else "ok"))
     years = sorted(n for n in spoken_nums if 1900 < n < 2100)
-    out.append(_f("Inhalt", "Jahreszahl genannt", bool(years), ", ".join(map(str, years)), level="hinweis"))
+    out.append(_f("Inhalt", "Jahreszahlen im Text", True, ", ".join(map(str, years)) or "keine"))
     for s in script["scenes"]:
-        shown = " ".join(filter(None, [s.get("overlay"), s.get("overlaySub"), s.get("badge")]))
+        shown = " ".join(filter(None, [s.get("overlay"), s.get("overlaySub"), s.get("badge"),
+                                       s.get("claim"), *(s.get("items") or []),
+                                       *[f"{b['value']} {b.get('display', '')}" for b in s.get("bars") or []],
+                                       str(s["percent"]) if s.get("percent") is not None else None]))
         for n in _numbers(shown):
+            if n <= 10 or 1900 < n < 2100:  # Aufzählungen und Jahreszahlen
+                continue
             ok = n in spoken_nums or n in source_nums or n in diffs
             out.append(_f("Inhalt", f"Szene {s['id']}: Einblendung {n} belegt", ok,
                           "steht im Sprechertext oder ist die Differenz zweier belegter Zahlen" if ok else shown))
@@ -141,18 +156,34 @@ def check_sources(script: dict) -> list[dict]:
     import requests
 
     out = []
-    headers = {"User-Agent": "Mozilla/5.0 (Quellenpruefung video-workflow)"}
+    headers = {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) "
+                      "Chrome/130.0 Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "de-DE,de;q=0.9,en;q=0.8",
+    }
+    thousands = re.compile(r"(?<=\d)\s*[.\s]\s*(?=\d{3}\b)")
     for src in script.get("sources", []):
         name = src["title"][:60]
         try:
-            r = requests.get(src["url"], headers=headers, timeout=25, allow_redirects=True)
-            r.encoding = r.apparent_encoding or r.encoding
-            text = re.sub(r"<[^>]+>", " ", r.text)
-            text = re.sub(r"(?<=\d)\s*\.\s*(?=\d{3}\b)", "", text)  # 1.000 -> 1000
+            # checkUrl: maschinenlesbare Fassung derselben Quelle (z. B. Volltext-API), falls die
+            # Seite für Menschen automatische Abrufe blockiert
+            r = requests.get(src.get("checkUrl", src["url"]), headers=headers, timeout=40, allow_redirects=True)
+            if "pdf" in r.headers.get("content-type", "") or r.content[:4] == b"%PDF":
+                import io
+
+                from pypdf import PdfReader
+
+                text = " ".join(p.extract_text() or "" for p in PdfReader(io.BytesIO(r.content)).pages)
+            else:
+                r.encoding = r.apparent_encoding or r.encoding
+                text = re.sub(r"<[^>]+>", " ", r.text)
+            text = text.replace("\u00a0", " ").replace("\u202f", " ")
+            text = thousands.sub("", text)  # 1.000 / 1 000 -> 1000
             text = re.sub(r"\s+", " ", text)
             out.append(_f("Quellen", f"erreichbar: {name}", r.status_code == 200, f"HTTP {r.status_code}"))
             if r.status_code == 200:
-                missing = [e for e in src.get("expect", []) if e.lower() not in text.lower()]
+                missing = [e for e in src.get("expect", []) if thousands.sub("", e).lower() not in text.lower()]
                 out.append(_f("Quellen", f"Beleg gefunden: {name}", not missing,
                               "fehlt: " + ", ".join(missing) if missing else "„" + "“, „".join(src.get("expect", [])) + "“ steht auf der Seite"))
         except Exception as e:

@@ -20,7 +20,7 @@ const Coin: React.FC<{ x: number; y: number; o?: number }> = ({ x, y, o = 1 }) =
   </g>
 );
 
-const Person: React.FC<{
+export const Person: React.FC<{
   x: number;
   skin: string;
   hair: string;

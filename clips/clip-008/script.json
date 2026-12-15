@@ -1,0 +1,103 @@
+{
+  "id": "clip-008",
+  "title": "Warum Wut viral geht",
+  "status": "entwurf",
+  "voice": "de_DE-thorsten-high",
+  "lengthScale": 1.0,
+  "pauseAfterSceneMs": 350,
+  "targetDurationSec": [
+    35,
+    75
+  ],
+  "endcard": {
+    "name": "Projektname",
+    "logo": null,
+    "slogan": "Wut ist kein Beweis."
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "kind": "hook",
+      "claim": "„DIE da sind an allem schuld!!!“",
+      "text": "Warum siehst du in deinem Feed so viel Wut auf „die anderen“? Das ist kein Zufall.",
+      "overlay": "Warum so viel Wut?"
+    },
+    {
+      "id": 2,
+      "kind": "icon",
+      "icons": [
+        "telefon",
+        "lupe"
+      ],
+      "text": "Forschende aus Cambridge und New York haben rund 2,7 Millionen Posts auf Facebook und Twitter ausgewertet, von Medien und Politikern.",
+      "overlay": "2,7 Millionen Posts",
+      "overlaySub": "Studie in PNAS, 2021"
+    },
+    {
+      "id": 3,
+      "kind": "icon",
+      "icons": [
+        "flamme",
+        "pfeil"
+      ],
+      "text": "Das Ergebnis: Jedes Wort über die politische Gegenseite erhöhte die Chance, dass ein Post geteilt wird, um 67 Prozent.",
+      "overlay": "+67 %",
+      "overlaySub": "Chance auf Teilen,\npro Wort über „die anderen“"
+    },
+    {
+      "id": 4,
+      "kind": "icon",
+      "icons": [
+        "megafon"
+      ],
+      "text": "Wer gegen andere austeilt, wird also belohnt, mit Klicks und Reichweite. Und du siehst davon mehr, als es in Wirklichkeit gibt.",
+      "overlay": "Wut wird belohnt"
+    },
+    {
+      "id": 5,
+      "kind": "liste",
+      "items": [
+        "Nicht aus Wut teilen",
+        "Wem nützt der Post?",
+        "Fairen Stimmen folgen"
+      ],
+      "text": "Was du tun kannst: Teil nichts aus Wut. Frag dich, wem der Post nützt. Und folge auch Leuten, die anders denken, aber fair bleiben.",
+      "overlay": "Was du tun kannst"
+    },
+    {
+      "id": 6,
+      "kind": "abschluss",
+      "text": "Wut ist kein Beweis. Die Quellen stehen in der Beschreibung.",
+      "overlay": "Wut ist kein Beweis.",
+      "overlaySub": "Quellen in der Beschreibung"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Rathje, Van Bavel, van der Linden: Out-group animosity drives engagement on social media (PNAS 2021)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8256037/",
+      "checkUrl": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8256037/fullTextXML",
+      "claim": "2.730.215 Posts (rund 2,7 Millionen) ausgewertet; jedes Wort über die Gegenseite erhöhte die Chance auf Teilen um 67 Prozent.",
+      "expect": [
+        "67%",
+        "2,730,215"
+      ]
+    },
+    {
+      "title": "University of Cambridge: Slamming political rivals may be the most effective way to go viral",
+      "url": "https://www.cam.ac.uk/stories/viralpolitics",
+      "claim": "Zusammenfassung der Studie: 2,7 Millionen Posts, 67 Prozent.",
+      "expect": [
+        "67%",
+        "2.7 million"
+      ]
+    }
+  ],
+  "description": "Eine Studie mit rund 2,7 Millionen Posts zeigt: Jedes Wort über die politische Gegenseite erhöhte die Chance aufs Teilen um 67 Prozent. Wut wird belohnt. So entziehst du dich.\n\nDie Stimme in diesem Video ist KI-generiert.",
+  "hashtags": [
+    "#SocialMedia",
+    "#Algorithmus",
+    "#Polarisierung",
+    "#Medienkompetenz"
+  ]
+}

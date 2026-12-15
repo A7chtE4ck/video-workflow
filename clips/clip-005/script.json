@@ -1,0 +1,96 @@
+{
+  "id": "clip-005",
+  "title": "Hass im Netz macht leise",
+  "status": "entwurf",
+  "voice": "de_DE-thorsten-high",
+  "lengthScale": 1.0,
+  "pauseAfterSceneMs": 350,
+  "targetDurationSec": [
+    35,
+    75
+  ],
+  "endcard": {
+    "name": "Projektname",
+    "logo": null,
+    "slogan": "Lass dich nicht leise machen."
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "kind": "hook",
+      "claim": "„Ist doch nur das Internet. Einfach ignorieren!“",
+      "text": "„Ist doch nur das Internet, einfach ignorieren.“ Klingt leicht. Aber Hass im Netz verändert, wer überhaupt noch etwas sagt.",
+      "overlay": "Einfach ignorieren?"
+    },
+    {
+      "id": 2,
+      "kind": "prozent",
+      "percent": 34,
+      "text": "Laut Statistischem Bundesamt sind im Jahr 2025 34 Prozent der Internetnutzenden auf Hassrede gestoßen. Mehr als jeder Dritte.",
+      "overlay": "34 %",
+      "overlaySub": "sind 2025 auf Hassrede gestoßen\nStatistisches Bundesamt"
+    },
+    {
+      "id": 3,
+      "kind": "prozent",
+      "percent": 57,
+      "color": "#3D405B",
+      "text": "In der Studie „Lauter Hass, leiser Rückzug“ sagten 57 Prozent der Befragten: Aus Angst äußern sie seltener ihre politische Meinung im Netz.",
+      "overlay": "57 %",
+      "overlaySub": "äußern aus Angst seltener ihre Meinung"
+    },
+    {
+      "id": 4,
+      "kind": "icon",
+      "icons": [
+        "megafon",
+        "sprechblase"
+      ],
+      "text": "Das ist das eigentliche Problem. Wenn die Ruhigen verstummen, wirken die Lauten wie die Mehrheit.",
+      "overlay": "Die Lauten wirken\nwie die Mehrheit"
+    },
+    {
+      "id": 5,
+      "kind": "liste",
+      "items": [
+        "Betroffenen beistehen",
+        "Hass melden",
+        "Sachlich weiterreden"
+      ],
+      "text": "Was hilft? Betroffenen öffentlich den Rücken stärken. Hass melden. Und selbst sachlich weiterreden.",
+      "overlay": "Was hilft"
+    },
+    {
+      "id": 6,
+      "kind": "abschluss",
+      "text": "Lass dich nicht leise machen. Die Quellen stehen in der Beschreibung.",
+      "overlay": "Lass dich nicht leise machen.",
+      "overlaySub": "Quellen in der Beschreibung"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Statistisches Bundesamt: Ein Drittel der Internetnutzenden stößt im Netz auf Hatespeech (27.11.2025)",
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2025/11/PD25_421_63.html",
+      "claim": "34 Prozent der Internetnutzenden sind im 1. Quartal 2025 auf Hassrede gestoßen.",
+      "expect": [
+        "34"
+      ]
+    },
+    {
+      "title": "Kompetenznetzwerk gegen Hass im Netz: Studie „Lauter Hass – leiser Rückzug“ (2024, PDF)",
+      "url": "https://hateaid.org/wp-content/uploads/2024/04/Studie_Lauter-Hass-leiser-Rueckzug.pdf",
+      "claim": "57 Prozent bekennen sich aus Angst seltener zu ihrer politischen Meinung.",
+      "expect": [
+        "57"
+      ]
+    }
+  ],
+  "description": "34 Prozent der Internetnutzenden sind 2025 auf Hassrede gestoßen. 57 Prozent äußern laut der Studie „Lauter Hass – leiser Rückzug“ aus Angst seltener ihre politische Meinung. So hilfst du.\n\nDie Stimme in diesem Video ist KI-generiert.",
+  "hashtags": [
+    "#HassImNetz",
+    "#Hatespeech",
+    "#Meinungsfreiheit",
+    "#Zivilcourage"
+  ]
+}

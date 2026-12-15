@@ -20,11 +20,29 @@ const Post: React.FC<{ y: number; i: number }> = ({ y, i }) => {
 };
 
 /** Szene 1 und 7: ein Feed, ein Kommentar mit der Behauptung, Lupe bzw. Häkchen. */
-export const Feed: React.FC<{ frame: number; mode: "start" | "end"; opacity: number }> = ({
+const DEFAULT_CLAIM = "„Geflüchtete kriegen mehr Geld als unsere Rentner.“";
+
+/** Bricht den Kommentartext in Zeilen von höchstens ~22 Zeichen um. */
+const wrap = (text: string, max = 22): string[] => {
+  const lines: string[] = [];
+  let cur = "";
+  for (const w of text.split(" ")) {
+    if (cur && (cur + " " + w).length > max) {
+      lines.push(cur);
+      cur = w;
+    } else cur = cur ? cur + " " + w : w;
+  }
+  if (cur) lines.push(cur);
+  return lines.slice(0, 4);
+};
+
+export const Feed: React.FC<{ frame: number; mode: "start" | "end"; opacity: number; claim?: string }> = ({
   frame,
   mode,
   opacity,
+  claim = DEFAULT_CLAIM,
 }) => {
+  const lines = wrap(claim);
   const scroll =
     mode === "start"
       ? interpolate(frame, [0, 34], [0, 900], {
@@ -71,19 +89,15 @@ export const Feed: React.FC<{ frame: number; mode: "start" | "end"; opacity: num
         transform={`translate(540 960) scale(${0.6 + 0.4 * card}) translate(-540 -960)`}
         opacity={Math.min(1, card * 1.5)}
       >
-        <rect x={250} y={810} width={580} height={300} rx={30} fill={C.white} stroke={C.terracotta} strokeWidth={6} />
+        <rect x={250} y={810} width={580} height={130 + lines.length * 52} rx={30} fill={C.white} stroke={C.terracotta} strokeWidth={6} />
         <circle cx={310} cy={868} r={30} fill={C.sand} />
         <rect x={356} y={852} width={170} height={16} rx={8} fill="#D9D3CC" />
         <rect x={356} y={876} width={100} height={12} rx={6} fill="#E8E3DD" />
-        <text x={290} y={960} fontSize={40} fontWeight={800} fill={C.ink}>
-          „Geflüchtete kriegen
-        </text>
-        <text x={290} y={1010} fontSize={40} fontWeight={800} fill={C.ink}>
-          mehr Geld als unsere
-        </text>
-        <text x={290} y={1060} fontSize={40} fontWeight={800} fill={C.ink}>
-          Rentner.“
-        </text>
+        {lines.map((l, i) => (
+          <text key={i} x={290} y={960 + i * 50} fontSize={40} fontWeight={800} fill={C.ink}>
+            {l}
+          </text>
+        ))}
       </g>
       {/* Lupe */}
       <g transform={`translate(${lensX} ${lensY}) rotate(-20)`} opacity={lensIn * (1 - morph)}>

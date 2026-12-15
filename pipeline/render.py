@@ -17,7 +17,8 @@ def build_props(script: dict, timeline: dict, captions: dict, out: Path) -> Path
     for sc in script["scenes"]:
         t = times[sc["id"]]
         scenes.append({
-            k: sc[k] for k in ("id", "kind", "text", "overlay", "overlaySub", "badge", "countTo") if k in sc
+            k: sc[k] for k in ("id", "kind", "text", "overlay", "overlaySub", "badge", "countTo", "claim",
+                               "icons", "bars", "percent", "color", "items") if k in sc
         } | {"visualStart": round(t["visualStart"], 3), "visualEnd": round(t["visualEnd"], 3)})
     endcard = dict(script.get("endcard") or {"name": "", "logo": None})
     if endcard.get("logo"):

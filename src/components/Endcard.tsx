@@ -3,7 +3,12 @@ import { C } from "../theme";
 import { ease, pop } from "../timing";
 
 /** Endkarte mit Logo (Platzhalter, solange kein Logo festgelegt ist). */
-export const Endcard: React.FC<{ frame: number; name: string; logo: string | null }> = ({ frame, name, logo }) => {
+export const Endcard: React.FC<{ frame: number; name: string; logo: string | null; slogan?: string }> = ({
+  frame,
+  name,
+  logo,
+  slogan = "Prüf Zahlen, bevor du teilst.",
+}) => {
   if (frame < 0) return null;
   const bg = ease(frame, 0, 10);
   const p = pop(frame, 6, 12);
@@ -54,7 +59,7 @@ export const Endcard: React.FC<{ frame: number; name: string; logo: string | nul
           borderRadius: 999,
         }}
       >
-        Prüf Zahlen, bevor du teilst.
+        {slogan}
       </div>
       <div style={{ opacity: ease(frame, 20, 30), fontSize: 38, fontWeight: 700, color: C.inkSoft }}>
         Quellen in der Beschreibung

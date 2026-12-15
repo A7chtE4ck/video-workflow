@@ -1,0 +1,101 @@
+{
+  "id": "clip-007",
+  "title": "Wer pflegt eigentlich Deutschland?",
+  "status": "entwurf",
+  "voice": "de_DE-thorsten-high",
+  "lengthScale": 1.0,
+  "pauseAfterSceneMs": 350,
+  "targetDurationSec": [
+    35,
+    75
+  ],
+  "endcard": {
+    "name": "Projektname",
+    "logo": null,
+    "slogan": "Sag ruhig mal Danke."
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "kind": "hook",
+      "claim": "„Die nehmen uns die Jobs weg.“",
+      "text": "„Die nehmen uns die Jobs weg.“ Schauen wir in einen Beruf, in dem dringend Leute gesucht werden: die Pflege.",
+      "overlay": "Jobs weggenommen?"
+    },
+    {
+      "id": 2,
+      "kind": "prozent",
+      "percent": 20,
+      "color": "#81B29A",
+      "text": "Laut Bundesagentur für Arbeit hatte im Jahr 2025 jede fünfte Pflegekraft in Deutschland eine ausländische Staatsangehörigkeit.",
+      "overlay": "Jede fünfte",
+      "overlaySub": "Pflegekraft hat einen ausländischen Pass\nBundesagentur für Arbeit, 2025"
+    },
+    {
+      "id": 3,
+      "kind": "icon",
+      "icons": [
+        "pfeil",
+        "pflege"
+      ],
+      "text": "Und mehr noch: Seit 2022 kommt der gesamte Zuwachs an Beschäftigten in der Pflege von Menschen mit ausländischem Pass.",
+      "overlay": "Seit 2022:\ndas ganze Plus"
+    },
+    {
+      "id": 4,
+      "kind": "icon",
+      "icons": [
+        "herz"
+      ],
+      "text": "Sie waschen, pflegen und trösten unsere Eltern und Großeltern. Die Bundesagentur sagt: Ohne sie würde die Pflege kollabieren.",
+      "overlay": "Ohne sie würde die\nPflege kollabieren",
+      "overlaySub": "Bundesagentur für Arbeit"
+    },
+    {
+      "id": 5,
+      "kind": "menschen",
+      "text": "Sie nehmen niemandem etwas weg. Sie halten etwas am Laufen, das wir alle irgendwann brauchen.",
+      "overlay": "Sie halten uns am Laufen"
+    },
+    {
+      "id": 6,
+      "kind": "abschluss",
+      "text": "Sag ruhig mal Danke. Die Quellen stehen in der Beschreibung.",
+      "overlay": "Sag ruhig mal Danke.",
+      "overlaySub": "Quellen in der Beschreibung"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bundesagentur für Arbeit: Tag der Pflege, jede fünfte Pflegekraft hat ausländische Staatsangehörigkeit (2026)",
+      "url": "https://www.arbeitsagentur.de/presse/2026-16-tag-der-pflege-jede-fuenfte-pflegekraft-hat-auslaendische-staatsangehoerigkeit",
+      "claim": "Jede fünfte Pflegekraft (20 Prozent) hat eine ausländische Staatsangehörigkeit; seit 2022 geht der Zuwachs allein auf ausländische Beschäftigte zurück.",
+      "expect": [
+        "fünfte"
+      ]
+    },
+    {
+      "title": "Statistik der BA: Arbeitsmarktsituation in Pflegeberufen (PDF)",
+      "url": "https://statistik.arbeitsagentur.de/DE/Statischer-Content/Statistiken/Themen-im-Fokus/Berufe/Generische-Publikationen/Arbeitsmarktsituation-in-Pflegeberufen.pdf",
+      "claim": "Anteil ausländischer Pflegekräfte 20 Prozent (2025), Beschäftigungszuwachs seit 2022 nur durch ausländische Beschäftigte.",
+      "expect": [
+        "2022"
+      ]
+    },
+    {
+      "title": "Ärzteblatt: Bundesagentur, Pflege würde ohne ausländische Kräfte kollabieren",
+      "url": "https://www.aerzteblatt.de/themen/pflegenotstand/bundesagentur-pflege-wurde-ohne-auslandische-krafte-kollabieren-3b63e4d8-7073-40e1-9043-442a1ba75522",
+      "claim": "Ohne ausländische Kräfte würde die Pflege kollabieren.",
+      "expect": [
+        "kollabieren"
+      ]
+    }
+  ],
+  "description": "Jede fünfte Pflegekraft in Deutschland hat eine ausländische Staatsangehörigkeit, und seit 2022 kommt der gesamte Zuwachs in der Pflege von ihnen. Sie nehmen niemandem etwas weg.\n\nDie Stimme in diesem Video ist KI-generiert.",
+  "hashtags": [
+    "#Pflege",
+    "#Fachkräfte",
+    "#Migration",
+    "#Danke"
+  ]
+}

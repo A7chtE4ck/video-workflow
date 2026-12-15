@@ -19,15 +19,30 @@ LEAD_IN_MS = 400
 TAIL_MS = 2600  # Platz für die Endkarte nach dem letzten Wort
 
 
+_ONES = ["", "ein", "zwei", "drei", "vier", "fünf", "sechs", "sieben", "acht", "neun"]
+_TENS = {2: "zwanzig", 3: "dreißig", 4: "vierzig", 5: "fünfzig", 6: "sechzig", 7: "siebzig", 8: "achtzig", 9: "neunzig"}
+
+
+_TWO_DIGITS = re.compile(r"(?<![\d.,])\d{2}(?!\d)(?![.,]\d)")
+
+
+def _two_digit_words(m: re.Match) -> str:
+    """Piper spricht 34 als „vier und dreißig“ mit Pause. Ausgeschrieben klingt es richtig."""
+    n = int(m.group(0))
+    if 21 <= n <= 99 and n % 10:
+        return _ONES[n % 10] + "und" + _TENS[n // 10]
+    return m.group(0)
+
+
 def spoken_text(scene: dict) -> str:
     """Text für die Stimme: eigenes speak-Feld oder Skripttext mit Aussprache-Hilfen."""
     if scene.get("speak"):
-        return scene["speak"]
+        return _TWO_DIGITS.sub(_two_digit_words, scene["speak"])
     lex = {k: v for k, v in json.loads(LEXICON.read_text(encoding="utf-8")).items() if not k.startswith("_")}
     text = scene["text"]
     for word in sorted(lex, key=len, reverse=True):
         text = re.sub(rf"(?<![\wäöüß]){re.escape(word)}(?![\wäöüß])", lex[word], text)
-    return text
+    return _TWO_DIGITS.sub(_two_digit_words, text)
 
 
 def _silence(n_samples: int) -> bytes:

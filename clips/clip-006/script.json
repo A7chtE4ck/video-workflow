@@ -1,0 +1,112 @@
+{
+  "id": "clip-006",
+  "title": "Lohnt sich Arbeit überhaupt noch?",
+  "status": "entwurf",
+  "voice": "de_DE-thorsten-high",
+  "lengthScale": 1.0,
+  "pauseAfterSceneMs": 350,
+  "targetDurationSec": [
+    35,
+    75
+  ],
+  "endcard": {
+    "name": "Projektname",
+    "logo": null,
+    "slogan": "Rechnen statt raten."
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "kind": "hook",
+      "claim": "„Mit Bürgergeld hast du mehr als mit Arbeit.“",
+      "text": "„Mit Bürgergeld hast du mehr, als wenn du arbeitest.“ Stimmt das? Rechnen wir nach.",
+      "overlay": "Mehr Geld ohne Arbeit?"
+    },
+    {
+      "id": 2,
+      "kind": "icon",
+      "icons": [
+        "euro"
+      ],
+      "text": "Der Mindestlohn liegt 2026 bei 13,90 Euro pro Stunde. Der Regelsatz der Grundsicherung für Alleinstehende liegt bei 563 Euro im Monat.",
+      "speak": "Der Mindestlohn liegt 2026 bei 13 Euro 90 pro Stunde. Der Regelsatz der Grundsicherung für Alleinstehende liegt bei 563 Euro im Monat.",
+      "overlay": "13,90 € pro Stunde",
+      "overlaySub": "Mindestlohn 2026\nRegelsatz Grundsicherung: 563 €"
+    },
+    {
+      "id": 3,
+      "kind": "icon",
+      "icons": [
+        "euro",
+        "pfeil"
+      ],
+      "countTo": 647,
+      "text": "Der Gewerkschaftsbund hat nachgerechnet: Wer allein lebt und Vollzeit zum Mindestlohn arbeitet, hat 647 Euro im Monat mehr zum Leben und Wohnen als jemand, der nur Grundsicherung bekommt.",
+      "overlay": "+647 € im Monat",
+      "overlaySub": "Vollzeit zum Mindestlohn, alleinstehend\nRechnung des DGB"
+    },
+    {
+      "id": 4,
+      "kind": "icon",
+      "icons": [
+        "lupe"
+      ],
+      "text": "Andere Rechnungen kommen mit anderen Annahmen auf etwas weniger. Aber alle zeigen: Wer arbeitet, hat mehr.",
+      "overlay": "Wer arbeitet, hat mehr."
+    },
+    {
+      "id": 5,
+      "kind": "menschen",
+      "text": "Der Mythos spielt Menschen mit wenig Geld gegeneinander aus. Dabei haben beide dasselbe Problem: Das Leben ist teuer.",
+      "overlay": "Nicht gegeneinander"
+    },
+    {
+      "id": 6,
+      "kind": "abschluss",
+      "text": "Rechnen statt raten. Die Quellen stehen in der Beschreibung.",
+      "overlay": "Rechnen statt raten.",
+      "overlaySub": "Quellen in der Beschreibung"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bundesregierung: Mindestlohn jetzt bei 13,90 Euro",
+      "url": "https://www.bundesregierung.de/breg-de/aktuelles/mindestlohn-steigt-2391010",
+      "claim": "Mindestlohn seit 1.1.2026: 13,90 Euro pro Stunde.",
+      "expect": [
+        "13,90"
+      ]
+    },
+    {
+      "title": "Bundesregierung: Regelsätze der Sozialleistungen bleiben unverändert",
+      "url": "https://www.bundesregierung.de/breg-de/aktuelles/nullrunde-buergergeld-2383676",
+      "claim": "Regelsatz für Alleinstehende 2026: 563 Euro.",
+      "expect": [
+        "563"
+      ]
+    },
+    {
+      "title": "DGB-Ratgeber Bürgergeld: Mindestlohn und Bürgergeld im Vergleich",
+      "url": "https://www.dgb.de/service/ratgeber/buergergeld/",
+      "claim": "Alleinstehend, Vollzeit zum Mindestlohn: 647 Euro mehr im Monat.",
+      "expect": [
+        "647"
+      ]
+    },
+    {
+      "title": "WSI Policy Brief 2025: Lohnabstand zwischen Mindestlohn und Bürgergeld (PDF)",
+      "url": "https://www.wsi.de/fpdf/HBS-009197/p_wsi_pb_90_2025.pdf",
+      "claim": "Andere Annahmen, kleinerer, aber deutlicher Abstand (557 Euro für Alleinstehende, Stand 2025).",
+      "expect": [
+        "557"
+      ]
+    }
+  ],
+  "description": "Wer allein lebt und Vollzeit zum Mindestlohn arbeitet, hat laut DGB 647 Euro im Monat mehr als mit Grundsicherung. Andere Rechnungen kommen auf etwas weniger, aber alle zeigen: Arbeit lohnt sich.\n\nDie Stimme in diesem Video ist KI-generiert.",
+  "hashtags": [
+    "#Mindestlohn",
+    "#Bürgergeld",
+    "#Grundsicherung",
+    "#Faktencheck"
+  ]
+}

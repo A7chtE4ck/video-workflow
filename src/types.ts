@@ -1,11 +1,23 @@
+import type { IconName } from "./components/Icons";
+
 export type SceneKind =
+  // Bausteine von Clip 1 (Küchentisch mit Waage)
   | "feed"
   | "grundsicherung"
   | "asyl"
   | "sachleistung"
   | "anerkannt"
   | "gemeinsam"
+  // allgemeine Bausteine für alle weiteren Clips
+  | "hook"
+  | "icon"
+  | "balken"
+  | "prozent"
+  | "liste"
+  | "menschen"
   | "abschluss";
+
+export type Bar = { label: string; value: number; display?: string; color?: string };
 
 export type Scene = {
   id: number;
@@ -15,6 +27,12 @@ export type Scene = {
   overlaySub?: string;
   badge?: string;
   countTo?: number;
+  claim?: string;
+  icons?: IconName[];
+  bars?: Bar[];
+  percent?: number;
+  color?: string;
+  items?: string[];
   /** Sekunden, aus timeline.json */
   visualStart: number;
   visualEnd: number;
@@ -29,5 +47,5 @@ export type ClipProps = {
   duration: number;
   scenes: Scene[];
   captions: Caption[];
-  endcard: { name: string; logo: string | null };
+  endcard: { name: string; logo: string | null; slogan?: string };
 };

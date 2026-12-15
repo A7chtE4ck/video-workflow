@@ -62,12 +62,25 @@ def _load_16k(audio: Path):
     return np.frombuffer(raw, dtype=np.int16).astype(np.float32) / 32768.0
 
 
+def _manual_words() -> set[str]:
+    """Wörter, die Whisper nicht zuverlässig schreiben kann (englische Namen u. Ä.)."""
+    import json
+
+    from .tts import LEXICON
+
+    lex = json.loads(LEXICON.read_text(encoding="utf-8"))
+    return {norm_tokens(w)[0] for w in lex.get("_nur_von_hand_pruefbar", []) if norm_tokens(w)}
+
+
 def _display_words(script: dict) -> list[dict]:
     """Alle Wörter des Skripts mit Szene und normalisierten Teilwörtern."""
+    manual = _manual_words()
     words = []
     for scene in script["scenes"]:
         for raw in scene["text"].split():
-            words.append({"text": raw, "scene": scene["id"], "norm": norm_tokens(raw)})
+            norm = norm_tokens(raw)
+            words.append({"text": raw, "scene": scene["id"], "norm": norm,
+                          "manual": bool(norm) and all(t in manual for t in norm)})
     return words
 
 
@@ -107,14 +120,16 @@ def align(script: dict, timeline: dict, heard: list[dict]) -> tuple[list[dict], 
     stats = {}
     for sid, (s0, s1) in scene_bounds.items():
         idx = [i for i, w in enumerate(words) if w["scene"] == sid]
-        matched = sum(1 for i in idx if words[i]["start"] is not None
+        auto = [i for i in idx if not words[i]["manual"]]
+        matched = sum(1 for i in auto if words[i]["start"] is not None
                       and s0 - 0.6 <= words[i]["start"] <= s1 + 0.3)
         for i in idx:  # Treffer außerhalb der eigenen Szene verwerfen
             if words[i]["start"] is not None and not (s0 - 0.6 <= words[i]["start"] <= s1 + 0.3):
                 words[i]["start"] = words[i]["end"] = None
-        stats[sid] = {"words": len(idx), "matched": matched,
-                      "ratio": round(matched / max(1, len(idx)), 3),
-                      "unmatched": [words[i]["text"] for i in idx if words[i]["start"] is None]}
+        stats[sid] = {"words": len(auto), "matched": matched,
+                      "ratio": round(matched / max(1, len(auto)), 3),
+                      "unmatched": [words[i]["text"] for i in auto if words[i]["start"] is None],
+                      "manual": [words[i]["text"] for i in idx if words[i]["manual"]]}
         _interpolate([words[i] for i in idx], s0, s1)
     return words, stats
 

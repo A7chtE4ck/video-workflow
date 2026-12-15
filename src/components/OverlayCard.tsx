@@ -19,16 +19,19 @@ export const OverlayCard: React.FC<{ frame: number; scene: Scene; hideFrom?: num
   const opacity = Math.min(inP, out);
 
   let main = scene.overlay;
-  if (scene.countTo) {
+  const countTo = scene.countTo ?? (scene.kind === "prozent" ? scene.percent : undefined);
+  if (countTo) {
     const n = Math.round(
-      interpolate(local, [20, 20 + 45], [0, scene.countTo], {
+      interpolate(local, [20, 20 + 45], [0, countTo], {
         extrapolateLeft: "clamp",
         extrapolateRight: "clamp",
       }),
     );
-    main = main.replace(String(scene.countTo), String(n));
+    const fmt = (x: number) => String(x).replace(/\B(?=(\d{3})+(?!\d))/g, ".");
+    main = main.includes(fmt(countTo)) ? main.replace(fmt(countTo), fmt(n)) : main.replace(String(countTo), String(n));
   }
-  const isNumber = Boolean(scene.countTo);
+  // Kurze Zahlen-Einblendungen („61 %“, „+647 € im Monat“) groß setzen
+  const isNumber = Boolean(countTo) || /^[+−-]?\d[\d.,]*\s?[%€]?/.test(scene.overlay) && scene.overlay.length <= 18;
   const badgeP = scene.badge ? pop(local, 80, 11) : 0;
 
   return (

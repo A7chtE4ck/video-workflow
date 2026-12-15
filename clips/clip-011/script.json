@@ -1,0 +1,95 @@
+{
+  "id": "clip-011",
+  "title": "Fake-Zitate in einer Minute prüfen",
+  "status": "entwurf",
+  "voice": "de_DE-thorsten-high",
+  "lengthScale": 1.0,
+  "pauseAfterSceneMs": 350,
+  "targetDurationSec": [
+    35,
+    75
+  ],
+  "endcard": {
+    "name": "Projektname",
+    "logo": null,
+    "slogan": "Erst suchen, dann teilen."
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "kind": "hook",
+      "claim": "„Das hat die Ministerin wirklich so gesagt!“",
+      "text": "Ein Foto, ein Name, ein empörendes Zitat. Solche Bilder werden tausendfach geteilt. Oft ist das Zitat erfunden.",
+      "overlay": "Echt gesagt?"
+    },
+    {
+      "id": 2,
+      "kind": "icon",
+      "icons": [
+        "zitat",
+        "warnung"
+      ],
+      "text": "Faktencheck-Redaktionen wie Correctiv entlarven immer wieder falsche Zitate von Politikerinnen und Politikern. Manche kursieren seit Jahren.",
+      "overlay": "Falsche Zitate\nkursieren seit Jahren"
+    },
+    {
+      "id": 3,
+      "kind": "liste",
+      "items": [
+        "Wörtlich suchen, in „…“",
+        "Plus Wort „Faktencheck“",
+        "Keine Quelle? Vorsicht!"
+      ],
+      "text": "So prüfst du ein Zitat in einer Minute: Gib einen Teil davon in Anführungszeichen in eine Suchmaschine ein. Such zusätzlich mit dem Wort Faktencheck. Und fehlen Quelle, Ort und Datum, ist das ein Warnsignal.",
+      "overlay": "In einer Minute geprüft"
+    },
+    {
+      "id": 4,
+      "kind": "icon",
+      "icons": [
+        "lupe"
+      ],
+      "text": "Steht eine Quelle dabei, schau selbst nach. Manchmal steht das Zitat dort gar nicht.",
+      "overlay": "Quelle selbst ansehen"
+    },
+    {
+      "id": 5,
+      "kind": "menschen",
+      "text": "Ein falsches Zitat zu teilen, passiert schnell. Es danach zu korrigieren, ist stark.",
+      "overlay": "Korrigieren ist stark"
+    },
+    {
+      "id": 6,
+      "kind": "abschluss",
+      "text": "Erst suchen, dann teilen. Die Quellen stehen in der Beschreibung.",
+      "overlay": "Erst suchen, dann teilen.",
+      "overlaySub": "Quellen in der Beschreibung"
+    }
+  ],
+  "sources": [
+    {
+      "title": "CORRECTIV: So kommen Sie Fake-Zitaten auf die Schliche",
+      "url": "https://correctiv.org/faktencheck/faktencheck-tipps/2024/01/08/so-kommen-sie-fake-zitaten-auf-die-schliche/",
+      "claim": "Zitat in Anführungszeichen suchen, mit „Faktencheck“ suchen, angegebene Quelle prüfen.",
+      "expect": [
+        "Anführungszeichen",
+        "Faktencheck"
+      ]
+    },
+    {
+      "title": "CORRECTIV: Teils falsche Politiker-Zitate verbreiten sich vor der Bundestagswahl wieder (2025)",
+      "url": "https://correctiv.org/faktencheck/2025/01/24/teils-falsche-politiker-zitate-verbreiten-sich-vor-der-bundestagswahl-wieder/",
+      "claim": "Falsche Politikerzitate kursieren seit Jahren immer wieder.",
+      "expect": [
+        "Zitat"
+      ]
+    }
+  ],
+  "description": "Viele Politikerzitate auf Sharepics sind erfunden. So prüfst du ein Zitat in einer Minute: wörtlich suchen, mit „Faktencheck“ suchen, angegebene Quelle selbst ansehen.\n\nDie Stimme in diesem Video ist KI-generiert.",
+  "hashtags": [
+    "#FakeNews",
+    "#Faktencheck",
+    "#Zitate",
+    "#Medienkompetenz"
+  ]
+}

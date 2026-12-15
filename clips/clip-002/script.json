@@ -1,0 +1,105 @@
+{
+  "id": "clip-002",
+  "title": "Deepfakes: Echt oder KI?",
+  "status": "entwurf",
+  "voice": "de_DE-thorsten-high",
+  "lengthScale": 1.0,
+  "pauseAfterSceneMs": 350,
+  "targetDurationSec": [
+    35,
+    75
+  ],
+  "endcard": {
+    "name": "Projektname",
+    "logo": null,
+    "slogan": "Erst prüfen, dann teilen."
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "kind": "hook",
+      "claim": "„Unglaublich, was der Minister da sagt! Sofort teilen!“",
+      "text": "Ein Video, ein Politiker, ein Satz, der dich wütend macht. Aber ist das überhaupt echt?",
+      "overlay": "Echt oder KI?"
+    },
+    {
+      "id": 2,
+      "kind": "prozent",
+      "percent": 61,
+      "text": "Laut einer Umfrage des Digitalverbands Bitkom sind 61 Prozent der Menschen in Deutschland schon auf Deepfakes gestoßen. Das sind mit KI gefälschte Videos, Bilder oder Stimmen.",
+      "overlay": "61 %",
+      "overlaySub": "sind schon auf Deepfakes gestoßen\nBitkom-Umfrage 2026"
+    },
+    {
+      "id": 3,
+      "kind": "prozent",
+      "percent": 34,
+      "color": "#81B29A",
+      "text": "Aber nur 34 Prozent trauen sich zu, sie sicher zu erkennen. Und die Fälschungen werden immer besser.",
+      "overlay": "34 %",
+      "overlaySub": "trauen sich zu, sie zu erkennen"
+    },
+    {
+      "id": 4,
+      "kind": "liste",
+      "items": [
+        "Wer hat es zuerst gepostet?",
+        "Berichten seriöse Medien?",
+        "Gibt es einen Faktencheck?"
+      ],
+      "text": "Deshalb hilft Nachprüfen mehr als genaues Hinschauen. Wer hat das Video zuerst veröffentlicht? Berichten seriöse Medien darüber? Und gibt es schon einen Faktencheck?",
+      "overlay": "Nachprüfen statt raten"
+    },
+    {
+      "id": 5,
+      "kind": "icon",
+      "icons": [
+        "flamme",
+        "uhr"
+      ],
+      "text": "Und wenn dich ein Video besonders wütend macht, warte kurz, bevor du es teilst. Starke Gefühle sind genau der Moment, in dem wir schnell klicken.",
+      "overlay": "Wütend? Kurz warten."
+    },
+    {
+      "id": 6,
+      "kind": "abschluss",
+      "text": "Erst prüfen, dann teilen. Die Quellen stehen in der Beschreibung.",
+      "overlay": "Erst prüfen, dann teilen.",
+      "overlaySub": "Quellen in der Beschreibung"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bitkom: Welche Rolle spielen Social Media, Fake News und Deepfakes im digitalen Alltag? (2026)",
+      "url": "https://www.bitkom.org/Bitkom/Publikationen/Social-Media-Desinformation-und-Deepfakes",
+      "claim": "61 Prozent sind schon auf Deepfakes gestoßen, 34 Prozent trauen sich zu, sie zu erkennen.",
+      "expect": [
+        "Deepfake"
+      ]
+    },
+    {
+      "title": "Bitkom-Studienbericht Desinformation und Social Media (PDF, 2026)",
+      "url": "https://www.bitkom.org/sites/main/files/2026-06/bitkom-studienbericht-desinformation-socialmedia.pdf",
+      "claim": "61 Prozent begegnet, 34 Prozent erkennen sicher.",
+      "expect": [
+        "61",
+        "34"
+      ]
+    },
+    {
+      "title": "CORRECTIV: Diese Tipps helfen, Falschmeldungen zu erkennen",
+      "url": "https://correctiv.org/faktencheck/ueber-uns/2019/05/14/diese-tipps-helfen-falschmeldungen-zu-erkennen/",
+      "claim": "Quelle prüfen, andere Medien vergleichen, Faktenchecks suchen.",
+      "expect": [
+        "Quelle"
+      ]
+    }
+  ],
+  "description": "Deepfakes sind mit KI gefälschte Videos, Bilder oder Stimmen. 61 Prozent der Menschen in Deutschland sind laut Bitkom schon darauf gestoßen, nur 34 Prozent trauen sich zu, sie zu erkennen. Drei Fragen helfen beim Prüfen.\n\nDie Stimme in diesem Video ist KI-generiert.",
+  "hashtags": [
+    "#Deepfakes",
+    "#KI",
+    "#Faktencheck",
+    "#Medienkompetenz"
+  ]
+}
