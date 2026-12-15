@@ -16,7 +16,7 @@ from .common import MODELS, run_ffmpeg, write_json
 LEXICON = Path(__file__).with_name("aussprache.json")
 
 LEAD_IN_MS = 400
-TAIL_MS = 1600
+TAIL_MS = 2600  # Platz für die Endkarte nach dem letzten Wort
 
 
 def spoken_text(scene: dict) -> str:

@@ -13,7 +13,7 @@ export const Clip: React.FC<ClipProps> = (props) => {
   const { scenes } = props;
   const kitchenStart = sec(findScene(scenes, "grundsicherung")?.visualStart ?? 1e6);
   const endStart = sec(findScene(scenes, "abschluss")?.visualStart ?? 1e6);
-  const endcardStart = sec(props.duration - 2.2);
+  const endcardStart = sec(props.duration - 2.3);
 
   const kitchenOpacity =
     ease(frame, kitchenStart - 6, kitchenStart + 8) * (1 - ease(frame, endStart - 8, endStart + 6));
