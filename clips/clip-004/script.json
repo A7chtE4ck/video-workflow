@@ -48,7 +48,7 @@
         "warnung"
       ],
       "countTo": 3294,
-      "text": "Insgesamt zählten die Behörden für 2025 genau 58.851 extremistische Straftaten, aus allen Richtungen. Die Gewalttaten stiegen um rund zehn Prozent auf 3.294.",
+      "text": "Insgesamt zählten die Behörden für 2025 genau 58.851 extremistische Straftaten, aus allen Richtungen. Die Gewalttaten stiegen um rund 10 Prozent auf 3.294.",
       "overlay": "3.294 Gewalttaten",
       "overlaySub": "extremistisch motiviert, 2025"
     },
@@ -85,7 +85,7 @@
     {
       "title": "Bundesregierung: Verfassungsschutzbericht 2025, steigende Bedrohung durch Extremismus",
       "url": "https://www.bundesregierung.de/breg-de/aktuelles/verfassungsschutzbericht-2025-2445498",
-      "claim": "58.851 Straftaten mit extremistischem Hintergrund, 3.294 Gewalttaten (rund zehn Prozent mehr).",
+      "claim": "58.851 Straftaten mit extremistischem Hintergrund, 3.294 Gewalttaten (rund 10 Prozent mehr).",
       "expect": [
         "58.851",
         "3.294"

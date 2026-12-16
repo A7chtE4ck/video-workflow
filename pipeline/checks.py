@@ -168,7 +168,14 @@ def check_sources(script: dict) -> list[dict]:
         try:
             # checkUrl: maschinenlesbare Fassung derselben Quelle (z. B. Volltext-API), falls die
             # Seite für Menschen automatische Abrufe blockiert
-            r = requests.get(src.get("checkUrl", src["url"]), headers=headers, timeout=40, allow_redirects=True)
+            for attempt in range(3):  # langsame Server: bis zu dreimal versuchen
+                try:
+                    r = requests.get(src.get("checkUrl", src["url"]), headers=headers, timeout=60,
+                                     allow_redirects=True)
+                    break
+                except requests.exceptions.Timeout:
+                    if attempt == 2:
+                        raise
             if "pdf" in r.headers.get("content-type", "") or r.content[:4] == b"%PDF":
                 import io
 

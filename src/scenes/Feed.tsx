@@ -56,7 +56,8 @@ export const Feed: React.FC<{ frame: number; mode: "start" | "end"; opacity: num
   const morph = mode === "end" ? ease(frame, 14, 26) : 0;
   const checkP = mode === "end" ? pop(frame, 20, 10) : 0;
   const lensX = 600 + (1 - lensIn) * 420;
-  const lensY = 1150 + (1 - lensIn) * 300;
+  const extra = Math.max(0, lines.length - 3) * 52; // lange Kommentare: Lupe und Häkchen tiefer
+  const lensY = 1150 + extra + (1 - lensIn) * 300;
 
   return (
     <svg
@@ -105,7 +106,7 @@ export const Feed: React.FC<{ frame: number; mode: "start" | "end"; opacity: num
         <circle cx={0} cy={0} r={92} fill="rgba(191,224,232,0.45)" stroke={C.navy} strokeWidth={22} />
       </g>
       {/* Häkchen */}
-      <g transform={`translate(640 1130) scale(${checkP})`}>
+      <g transform={`translate(640 ${1130 + extra}) scale(${checkP})`}>
         <circle r={100} fill={C.check} />
         <path d="M -48 4 L -14 38 L 52 -34" stroke={C.white} strokeWidth={26} fill="none" strokeLinecap="round" strokeLinejoin="round" />
       </g>

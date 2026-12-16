@@ -7,6 +7,7 @@ Whisper und Skript übereinstimmen, ist zugleich die Prüfung der Aussprache.
 from __future__ import annotations
 
 import difflib
+import re
 from pathlib import Path
 
 from .common import MODELS, norm_tokens, write_json
@@ -92,6 +93,14 @@ def align(script: dict, timeline: dict, heard: list[dict]) -> tuple[list[dict], 
         for t in w["norm"]:
             s_tokens.append(t)
             s_owner.append(i)
+    # Whisper schreibt Zahlen manchmal getrennt („58 .851“): wieder zusammenfügen
+    merged: list[dict] = []
+    for w in heard:
+        if merged and re.match(r"^[.,]\d", w["word"]) and re.search(r"\d$", merged[-1]["word"]):
+            merged[-1] = {"word": merged[-1]["word"] + w["word"], "start": merged[-1]["start"], "end": w["end"]}
+        else:
+            merged.append(dict(w))
+    heard = merged
     h_tokens, h_times = [], []
     for w in heard:
         for t in norm_tokens(w["word"]):

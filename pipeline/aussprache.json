@@ -20,7 +20,19 @@
     "Whataboutism",
     "HateAid",
     "Correctiv",
-    "Bitkom"
+    "Bitkom",
+    "Feed",
+    "Erstens",
+    "Zweitens",
+    "Drittens"
   ],
-  "_hinweis_von_hand": "Englische Namen und Begriffe kann Whisper nicht zuverlässig schreiben. Sie zählen nicht in den automatischen Abgleich und stehen im Prüfbericht als 'von Hand anhören'."
+  "_hinweis_von_hand": "Englische Namen und Begriffe kann Whisper nicht zuverlässig schreiben. Sie zählen nicht in den automatischen Abgleich und stehen im Prüfbericht als 'von Hand anhören'.",
+  "Familienchat": "Familien-Tschätt",
+  "Internetnutzenden": "Internet-Nutzenden",
+  "Rückzug": "Rück-Zug",
+  "Feed": "Fied",
+  "nützt": "nühtzt",
+  "abwürgt": "abwührgt",
+  "Bundesländern": "Bundes-Ländern",
+  "anonym": "ano-nühm"
 }

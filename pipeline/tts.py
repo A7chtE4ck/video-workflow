@@ -34,15 +34,37 @@ def _two_digit_words(m: re.Match) -> str:
     return m.group(0)
 
 
+_YEAR = re.compile(r"(?<![\d.,])20\d{2}(?![\d.,]?\d)")
+
+
+def _year_words(m: re.Match) -> str:
+    """Piper zerhackt Jahreszahlen („zweitausendfünf … und zwanzig“). Ausgeschrieben klingen sie richtig."""
+    rest = int(m.group(0)) % 100
+    if rest == 0:
+        tail = ""
+    elif rest < 10:
+        tail = ["", "eins", "zwei", "drei", "vier", "fünf", "sechs", "sieben", "acht", "neun"][rest]
+    elif rest < 20:
+        tail = ["zehn", "elf", "zwölf", "dreizehn", "vierzehn", "fünfzehn", "sechzehn", "siebzehn",
+                "achtzehn", "neunzehn"][rest - 10]
+    else:
+        tail = (_ONES[rest % 10] + "und" if rest % 10 else "") + _TENS[rest // 10]
+    return "zweitausend" + tail
+
+
+def _numbers_to_speech(text: str) -> str:
+    return _TWO_DIGITS.sub(_two_digit_words, _YEAR.sub(_year_words, text))
+
+
 def spoken_text(scene: dict) -> str:
     """Text für die Stimme: eigenes speak-Feld oder Skripttext mit Aussprache-Hilfen."""
     if scene.get("speak"):
-        return _TWO_DIGITS.sub(_two_digit_words, scene["speak"])
+        return _numbers_to_speech(scene["speak"])
     lex = {k: v for k, v in json.loads(LEXICON.read_text(encoding="utf-8")).items() if not k.startswith("_")}
     text = scene["text"]
     for word in sorted(lex, key=len, reverse=True):
         text = re.sub(rf"(?<![\wäöüß]){re.escape(word)}(?![\wäöüß])", lex[word], text)
-    return _TWO_DIGITS.sub(_two_digit_words, text)
+    return _numbers_to_speech(text)
 
 
 def _silence(n_samples: int) -> bytes:
